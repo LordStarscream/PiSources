@@ -1,6 +1,6 @@
 ---
 name: dev-env
-description: Dev-Orchestrator: planen, mit Subagents implementieren, testen, reviewen, committen; laufende Aufgaben fortsetzen. Statusfragen → status-Skill.
+description: "Dev-Orchestrator: planen, mit Subagents implementieren, testen, reviewen, committen; laufende Aufgaben fortsetzen. Statusfragen → status-Skill."
 ---
 # Dev-Env
 Start: `.pi/MEMORY.md` + aktive Aufgabe in `.tasks/` lesen; laufende Aufgabe fortsetzen. Reine Statusfragen → status-Skill (nur lesen).
